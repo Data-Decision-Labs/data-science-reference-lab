@@ -1,0 +1,237 @@
+[
+  {
+    "path": "00_repository_guide/01_how_to_use_this_repository.ipynb",
+    "title": "How to Use This Repository",
+    "level": "Beginner"
+  },
+  {
+    "path": "00_repository_guide/02_colab_jupyter_and_environment_setup.ipynb",
+    "title": "Colab, Jupyter and Environment Setup",
+    "level": "Beginner"
+  },
+  {
+    "path": "01_python_foundations/01_variables_and_data_types.ipynb",
+    "title": "Variables and Data Types",
+    "level": "Beginner"
+  },
+  {
+    "path": "01_python_foundations/02_collections_lists_tuples_dicts_sets.ipynb",
+    "title": "Python Collections",
+    "level": "Beginner"
+  },
+  {
+    "path": "01_python_foundations/03_conditionals_and_loops.ipynb",
+    "title": "Conditionals and Loops",
+    "level": "Beginner"
+  },
+  {
+    "path": "01_python_foundations/04_functions_and_scope.ipynb",
+    "title": "Functions and Scope",
+    "level": "Beginner"
+  },
+  {
+    "path": "01_python_foundations/05_errors_files_and_modules.ipynb",
+    "title": "Errors, Files and Modules",
+    "level": "Beginner"
+  },
+  {
+    "path": "02_numpy_foundations/01_arrays_shapes_and_indexing.ipynb",
+    "title": "NumPy Arrays, Shapes and Indexing",
+    "level": "Beginner"
+  },
+  {
+    "path": "02_numpy_foundations/02_vectorisation_and_broadcasting.ipynb",
+    "title": "Vectorisation and Broadcasting",
+    "level": "Intermediate"
+  },
+  {
+    "path": "02_numpy_foundations/03_aggregation_randomness_and_linear_algebra.ipynb",
+    "title": "Aggregation, Randomness and Linear Algebra",
+    "level": "Intermediate"
+  },
+  {
+    "path": "03_pandas_and_data_handling/01_dataframe_fundamentals.ipynb",
+    "title": "Pandas DataFrame Fundamentals",
+    "level": "Beginner"
+  },
+  {
+    "path": "03_pandas_and_data_handling/02_select_filter_sort_transform.ipynb",
+    "title": "Selecting, Filtering and Transforming Data",
+    "level": "Beginner"
+  },
+  {
+    "path": "03_pandas_and_data_handling/03_groupby_pivot_and_crosstab.ipynb",
+    "title": "GroupBy, Pivot Tables and Crosstabs",
+    "level": "Intermediate"
+  },
+  {
+    "path": "03_pandas_and_data_handling/04_merge_join_and_concat.ipynb",
+    "title": "Merging, Joining and Concatenating Data",
+    "level": "Intermediate"
+  },
+  {
+    "path": "03_pandas_and_data_handling/05_dates_reshaping_and_rolling.ipynb",
+    "title": "Dates, Reshaping and Rolling Calculations",
+    "level": "Intermediate"
+  },
+  {
+    "path": "04_data_cleaning/01_missing_values.ipynb",
+    "title": "Missing Values: Diagnosis and Treatment",
+    "level": "Beginner"
+  },
+  {
+    "path": "04_data_cleaning/02_duplicates_and_entity_resolution.ipynb",
+    "title": "Duplicates and Entity Resolution",
+    "level": "Intermediate"
+  },
+  {
+    "path": "04_data_cleaning/03_text_categories_and_data_types.ipynb",
+    "title": "Cleaning Text, Categories and Data Types",
+    "level": "Beginner"
+  },
+  {
+    "path": "04_data_cleaning/04_outliers_and_business_rules.ipynb",
+    "title": "Outliers and Business Rules",
+    "level": "Intermediate"
+  },
+  {
+    "path": "04_data_cleaning/05_data_leakage_and_cleaning_audits.ipynb",
+    "title": "Data Leakage and Cleaning Audits",
+    "level": "Intermediate"
+  },
+  {
+    "path": "05_data_visualisation/01_chart_selection_and_matplotlib.ipynb",
+    "title": "Chart Selection and Matplotlib Fundamentals",
+    "level": "Beginner"
+  },
+  {
+    "path": "05_data_visualisation/02_distribution_relationship_and_comparison_plots.ipynb",
+    "title": "Distribution, Relationship and Comparison Plots",
+    "level": "Intermediate"
+  },
+  {
+    "path": "05_data_visualisation/03_visual_storytelling_and_misleading_charts.ipynb",
+    "title": "Visual Storytelling and Misleading Charts",
+    "level": "Intermediate"
+  },
+  {
+    "path": "06_statistics_and_probability/01_descriptive_statistics_and_distributions.ipynb",
+    "title": "Descriptive Statistics and Distributions",
+    "level": "Beginner"
+  },
+  {
+    "path": "06_statistics_and_probability/02_probability_and_bayes.ipynb",
+    "title": "Probability and Bayes\u2019 Theorem",
+    "level": "Intermediate"
+  },
+  {
+    "path": "06_statistics_and_probability/03_sampling_clt_and_confidence_intervals.ipynb",
+    "title": "Sampling, CLT and Confidence Intervals",
+    "level": "Intermediate"
+  },
+  {
+    "path": "06_statistics_and_probability/04_hypothesis_tests_correlation_and_ab_testing.ipynb",
+    "title": "Hypothesis Tests, Correlation and A/B Testing",
+    "level": "Intermediate"
+  },
+  {
+    "path": "07_exploratory_data_analysis/01_eda_workflow.ipynb",
+    "title": "Exploratory Data Analysis Workflow",
+    "level": "Beginner"
+  },
+  {
+    "path": "07_exploratory_data_analysis/02_target_and_segment_analysis.ipynb",
+    "title": "Target and Segment Analysis",
+    "level": "Intermediate"
+  },
+  {
+    "path": "08_feature_engineering/01_scaling_encoding_and_transformations.ipynb",
+    "title": "Scaling, Encoding and Transformations",
+    "level": "Intermediate"
+  },
+  {
+    "path": "08_feature_engineering/02_domain_features_interactions_and_dates.ipynb",
+    "title": "Domain Features, Interactions and Dates",
+    "level": "Intermediate"
+  },
+  {
+    "path": "08_feature_engineering/03_columntransformer_and_custom_pipelines.ipynb",
+    "title": "ColumnTransformer and Reusable Pipelines",
+    "level": "Intermediate"
+  },
+  {
+    "path": "09_supervised_learning/01_supervised_learning_foundations.ipynb",
+    "title": "Supervised Learning Foundations",
+    "level": "Beginner"
+  },
+  {
+    "path": "09_supervised_learning/02_linear_and_logistic_regression.ipynb",
+    "title": "Linear and Logistic Regression",
+    "level": "Intermediate"
+  },
+  {
+    "path": "09_supervised_learning/03_decision_trees_and_random_forests.ipynb",
+    "title": "Decision Trees and Random Forests",
+    "level": "Intermediate"
+  },
+  {
+    "path": "09_supervised_learning/04_knn_svm_and_model_choice.ipynb",
+    "title": "KNN, SVM and Model Choice",
+    "level": "Intermediate"
+  },
+  {
+    "path": "10_model_evaluation_and_tuning/01_classification_metrics_and_thresholds.ipynb",
+    "title": "Classification Metrics and Thresholds",
+    "level": "Intermediate"
+  },
+  {
+    "path": "10_model_evaluation_and_tuning/02_roc_pr_calibration_and_regression_metrics.ipynb",
+    "title": "ROC, Precision\u2013Recall, Calibration and Regression Metrics",
+    "level": "Intermediate"
+  },
+  {
+    "path": "10_model_evaluation_and_tuning/03_cross_validation_and_hyperparameter_tuning.ipynb",
+    "title": "Cross-Validation and Hyperparameter Tuning",
+    "level": "Intermediate"
+  },
+  {
+    "path": "11_unsupervised_learning/01_kmeans_and_cluster_evaluation.ipynb",
+    "title": "K-Means and Cluster Evaluation",
+    "level": "Intermediate"
+  },
+  {
+    "path": "11_unsupervised_learning/02_hierarchical_clustering_and_dendrograms.ipynb",
+    "title": "Hierarchical Clustering and Dendrograms",
+    "level": "Intermediate"
+  },
+  {
+    "path": "11_unsupervised_learning/03_dbscan_and_density_clustering.ipynb",
+    "title": "DBSCAN and Density-Based Clustering",
+    "level": "Intermediate"
+  },
+  {
+    "path": "12_feature_selection_and_dimensionality_reduction/01_feature_selection_methods.ipynb",
+    "title": "Feature Selection Methods",
+    "level": "Intermediate"
+  },
+  {
+    "path": "12_feature_selection_and_dimensionality_reduction/02_pca_explained_variance_and_visualisation.ipynb",
+    "title": "PCA, Explained Variance and Visualisation",
+    "level": "Intermediate"
+  },
+  {
+    "path": "18_business_decision_making/01_from_prediction_to_business_decision.ipynb",
+    "title": "From Prediction to Business Decision",
+    "level": "Intermediate"
+  },
+  {
+    "path": "18_business_decision_making/02_lift_profit_and_executive_recommendations.ipynb",
+    "title": "Lift, Profit and Executive Recommendations",
+    "level": "Intermediate"
+  },
+  {
+    "path": "19_messy_data_decision_labs/01_how_to_approach_a_messy_data_decision_lab.ipynb",
+    "title": "How to Approach a Messy Data Decision Lab",
+    "level": "Intermediate"
+  }
+]
